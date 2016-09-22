@@ -13,7 +13,7 @@ Methods to work with contexts:
 
 ###**startContext**
 Starts specific context.
-~~~~
+```javascript
 {
     "jsonrpc": "2.0",
     "method": "startContext",
@@ -29,7 +29,7 @@ Starts specific context.
     },
     "id": 1
 }
-~~~~
+```
 Parameters:
 - **id** - Id of the context. This should be unique id for the context, ideally GUID. You must keep track of it to be able to close the context later. Even if 2 identical contexts are logged (with the same name and data), they must have unique id.
 - **name** - Name of the context. For example, "StartMissionContext".
@@ -42,7 +42,7 @@ Parameters:
 
 ###**endContext**
 Ends context with given id. If context ID has child contexts, they will also be closed.
-~~~~
+```javascript
 {
     "jsonrpc": "2.0",
     "method": "endContext",
@@ -52,7 +52,7 @@ Ends context with given id. If context ID has child contexts, they will also be 
     },
     "id": 1
 }
-~~~~
+```
 Parameters:
 - **id** - Id of the context to close. 
 - **timeEnded** - optional parameter, unix timestamp in milliseconds (UTC). If not provided, server time from Date.now() will be used.
@@ -61,7 +61,7 @@ Parameters:
 
 ###**restoreContext**
 Restores previously closed context. This is useful if you want to restore the state of your app after it was closed. The context status will be marked as "static" and timeEnded will be reset to null.
-~~~~
+```javascript
 {
     "jsonrpc": "2.0",
     "method": "restoreContext",
@@ -70,6 +70,6 @@ Restores previously closed context. This is useful if you want to restore the st
     },
     "id": 1
 }
-~~~~
+```
 Parameters:
 - **id** - Id of the context to restore
