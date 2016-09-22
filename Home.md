@@ -34,4 +34,4 @@ The package includes standard server.js bootstrap script that you can use.
 - [Extending the functionality](https://github.com/rdata-systems/rdata-server/wiki/5.-Extending-the-functionality)
 
 ## Examples
-For more examples, see **tests** folder.
+For more examples, see [**test**](https://github.com/rdata-systems/rdata-server/tree/master/test) folder.
