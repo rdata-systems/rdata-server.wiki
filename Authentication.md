@@ -7,22 +7,22 @@ By default, simple **"authenticate"** method is provided that accepts single par
 Here is the example of the default authentication:
 
 **Request**
-~~~~
+```javascript
 {
     "jsonrpc": "2.0",
     "method": "authenticate",
     "params": {"userId": "USERTOKEN"},
     "id": 1
 }
-~~~~
+```
 
 **Result**
-~~~~
+```javascript
 {
     "jsonrpc": "2.0",
     "result": true,
     "id": 1
 }
-~~~~
+```
 
 To write your own authentication module, see Extending the functionality.
