@@ -11,7 +11,8 @@ When working with contexts, built-in events will be logged, such as StartContext
 Methods to work with contexts:
 
 
-**startContext** - Starts specific context.
+###**startContext**
+Starts specific context.
 ~~~~
 {
     "jsonrpc": "2.0",
@@ -39,7 +40,8 @@ Parameters:
 
 
 
-**endContext** - Ends context with given id. If context ID has child contexts, they will also be closed.
+###**endContext**
+Ends context with given id. If context ID has child contexts, they will also be closed.
 ~~~~
 {
     "jsonrpc": "2.0",
@@ -57,7 +59,8 @@ Parameters:
 
 
 
-**restoreContext** - restores previously closed context. This is useful if you want to restore the state of your app after it was closed. The context status will be marked as "static" and timeEnded will be reset to null.
+###**restoreContext**
+Restores previously closed context. This is useful if you want to restore the state of your app after it was closed. The context status will be marked as "static" and timeEnded will be reset to null.
 ~~~~
 {
     "jsonrpc": "2.0",
