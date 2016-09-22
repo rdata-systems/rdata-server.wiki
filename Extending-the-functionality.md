@@ -6,7 +6,7 @@ RData-Server is built to be extendable. To extend functionality of the server, y
 In the server options, you can provide **exposed** or **exposedAnonymously** methods. This will add or overwrite existing exposed methods. Exposed methods require user to be authenticated, while methods that are Exposed Anonymously do not require that.
 
 For example, to provide your own authentication method, you need to anonymously expose an "authenticate" method:
-~~~~
+```javascript
 var customAuthenticationMethod = function(connection, params, callback){
     connection.userId = params.userId;
     connection.authToken = params.authToken;
@@ -22,12 +22,12 @@ var options = {
     } 
 };
 var server = new RDataServer(options);
-~~~~
+```
 
 This example accepts custom "authToken" in params and writes it into the connection object.
 
 Exposing non-anonymous method is very similar:
-~~~~
+```javascript
 var myMethod = function(connection, params, callback){
     callback(null, "result");
 };
@@ -41,7 +41,7 @@ var options = {
     } 
 };
 var server = new RDataServer(options);
-~~~~
+```
 
 In both anonymous and non-anonymous custom exposed methods, you must call the "callback" and provide error object as null in first argument, and result object in the second argument (this will be sent to the client).
 
@@ -49,7 +49,7 @@ In both anonymous and non-anonymous custom exposed methods, you must call the "c
 Exposing custom controllers is very similar to exposing custom methods. However, exposing controllers gives you more power. The most important thing about controllers is that all controllers are asynchronously initialized with the server object when server starts. This gives you ability to asynchronously initialize your controller using, for example, database connection object. For example, you can build your collections, ensure indexes etc.
 
 Here is the example of custom authentication controller:
-~~~~
+```javascript
 function CustomAuthController(server){
     if (this instanceof CustomAuthController === false) {
         return new CustomAuthController(server);
@@ -83,4 +83,4 @@ function CustomAuthController(server){
         'authenticate': self.customAuthentication,
     };
 }
-~~~~
+```
