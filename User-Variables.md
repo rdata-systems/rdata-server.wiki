@@ -4,7 +4,7 @@ RData server supports logging user variables. This is helpful when you want to l
 
 ###**insertVariable**
 Inserts a specific variable associated with user authenticated.
-~~~~
+```javascript
 {
     "jsonrpc": "2.0",
     "method": "insertVariable",
@@ -14,14 +14,14 @@ Inserts a specific variable associated with user authenticated.
     },
     "id": 1
 }
-~~~~
+```
 Parameters:
 - **key** - variable name
 - **value** - variable value. Can contain primitive or array/object
 
 ###**replaceVariable**
 Replaces user variable. MongoDB method replaceOne will be used. This is helpful when you have a structural data that you want to fully overwrite. Must contain either "key" or "filter".
-~~~~
+```javascript
 {
     "jsonrpc": "2.0",
     "method": "insertVariable",
@@ -35,7 +35,7 @@ Replaces user variable. MongoDB method replaceOne will be used. This is helpful 
     },
     "id": 1
 }
-~~~~
+```
 Parameters:
 - **key** - variable name
 - **value** - optional parameter, new variable value. Can contain primitive or array/object. If not provided, filter will be user.
@@ -44,7 +44,7 @@ Parameters:
 
 ###**update**
 Updates user variable. MongoDB method updateOne will be used. Must contain either "key" or "filter".
-~~~~
+```javascript
 {
     "jsonrpc": "2.0",
     "method": "insertVariable",
@@ -59,7 +59,7 @@ Updates user variable. MongoDB method updateOne will be used. Must contain eithe
     },
     "id": 1
 }
-~~~~
+```
 Parameters:
 - **key** - variable name
 - **value** - new variable value. Can contain primitive or array/object. 
