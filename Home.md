@@ -26,9 +26,9 @@ RDataServer options:
 The package includes standard server.js bootstrap script that you can use.
 
 ## Wiki index:
-- Json-RPC server implementation
-- Authentication
-- Events
-- Contexts
-- User Variables
-- Extending the functionality
+- [Json-RPC server implementation](https://github.com/rdata-systems/rdata-server/wiki/Json-RPC-over-Websockets-server-implementation)
+- [Authentication](https://github.com/rdata-systems/rdata-server/wiki/Authentication)
+- [Events](https://github.com/rdata-systems/rdata-server/wiki/Events)
+- [Contexts](https://github.com/rdata-systems/rdata-server/wiki/Contexts)
+- [User Variables](https://github.com/rdata-systems/rdata-server/wiki/User-Variables)
+- [Extending the functionality](https://github.com/rdata-systems/rdata-server/wiki/Extending-the-functionality)
