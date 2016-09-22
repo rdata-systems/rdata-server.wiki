@@ -10,6 +10,7 @@ When working with contexts, built-in events will be logged, such as StartContext
 
 Methods to work with contexts:
 
+
 **startContext** - Starts specific context.
 ~~~~
 {
@@ -37,6 +38,7 @@ Parameters:
 - **data** - Custom data of the context.
 
 
+
 **endContext** - Ends context with given id. If context ID has child contexts, they will also be closed.
 ~~~~
 {
@@ -52,6 +54,7 @@ Parameters:
 Parameters:
 - **id** - Id of the context to close. 
 - **timeEnded** - optional parameter, unix timestamp in milliseconds (UTC). If not provided, server time from Date.now() will be used.
+
 
 
 **restoreContext** - restores previously closed context. This is useful if you want to restore the state of your app after it was closed. The context status will be marked as "static" and timeEnded will be reset to null.
