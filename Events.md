@@ -1,7 +1,8 @@
 ## Events
 Events are the simplest way of logging non-persistent data into the system. Main method to log event is **"logEvent"**.
 
-**logEvent** - Logs specific event.
+###**logEvent**
+Logs specific event.
 ~~~~ 
 {
     "jsonrpc": "2.0",
