@@ -3,7 +3,7 @@ Events are the simplest way of logging non-persistent data into the system. Main
 
 ###**logEvent**
 Logs specific event.
-~~~~ 
+```javascript
 {
     "jsonrpc": "2.0",
     "method": "logEvent",
@@ -15,7 +15,7 @@ Logs specific event.
         }
     }
 }
-~~~~ 
+```
 Parameters:
 - **name** - contains name, for example, MissionFailedEvent
 - **time** - optional parameter, unix timestamp in milliseconds (UTC). If not provided, server time from Date.now() will be used.
