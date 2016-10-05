@@ -40,7 +40,7 @@ Server will return an array of responses for each request:
     },
     {
         "jsonrpc": "2.0",
-        "id": 1,
+        "id": 2,
         "result": true
     },
 ]
