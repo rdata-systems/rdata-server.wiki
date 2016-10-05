@@ -97,5 +97,7 @@ This will generate a single response that validates that all requests in the bul
 }
 ```
 
+**Warning**: Having bulk requests inside another bulk requests is not supported.
+
 
 
