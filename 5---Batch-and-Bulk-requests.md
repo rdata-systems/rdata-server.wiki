@@ -97,7 +97,7 @@ This will generate a single response that validates that all requests in the bul
 }
 ```
 
-**Warning**: Having bulk requests inside another bulk requests is not supported.
+**Warning**: Having bulk requests inside another bulk requests is not supported and will return Invalid Request error. However, you can stack multiple Bulk Requests inside a Batch Request.
 
 
 
