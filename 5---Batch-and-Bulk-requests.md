@@ -56,7 +56,6 @@ You can use it like this:
 {
     "jsonrpc": jsonRpcVersion,
     "method": "bulkRequest",
-    "id": bulkRequestId,
     "params": {
         "requests": [
             {
