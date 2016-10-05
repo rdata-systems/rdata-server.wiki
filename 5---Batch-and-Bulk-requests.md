@@ -49,6 +49,7 @@ Server will return an array of responses for each request:
 Although this is a very useful way of batching requests that follows Json-RPC 2.0 specification, this way doesn't fit all the cases. If you need to send multiple requests that don't require individual responses (like most data logging requests), you can use Bulk Request that is not part of the Json-RPC protocol but was built on top of it to fit the RData needs.
 
 ## Bulk Request (RData-specific)
+RData-Server has a special Bulk Request controller called RDataBulkRequestController. It exposes 1 non-anonymous method called **bulkRequest**.
 You can send **bulk** request like this:
 
 ```javascript
